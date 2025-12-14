@@ -16,7 +16,7 @@
         "@neondatabase/serverless": "0.10.4",
         "@stackframe/stack": "2.7.6",
         "drizzle-orm": "^0.39.3",
-        "next": "15.1.6",
+        "next": "15.4.10",
         "react": "^19.0.0",
         "react-dom": "^19.0.0",
         "stripe": "^17.6.0"
